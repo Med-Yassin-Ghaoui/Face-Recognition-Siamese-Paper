@@ -1,0 +1,17 @@
+# Dataset images
+data/
+
+# Model checkpoints and binary artifacts
+*.pth
+*.pt
+*.zip
+
+# Template database (runtime-generated)
+db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
